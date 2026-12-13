@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "protocol": "pdfbench-2",
+  "model": "example/model",
+  "revision": "v1",
+  "task": "molinst",
+  "dataset_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "samples": 100,
+  "candidates_per_sample": 3,
+  "source": "https://example.org/reports/model-v1",
+  "metrics": {
+    "repeat": [12.3, 0.4],
+    "rep2": [26.1, 1.3]
+  }
+}

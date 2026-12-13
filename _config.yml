@@ -1,0 +1,10 @@
+data_dir: submissions
+exclude:
+  - dist
+  - build.py
+  - README.md
+  - LICENSE
+  - submissions
+  - static/images/discussion
+  - static/images/introduction
+  - static/images/PDFBench1.2.png

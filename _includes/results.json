@@ -1,0 +1,5 @@
+{
+  "paper": {% include_relative data/paper.json %},
+  "archive": {% include_relative data/archive.json %},
+  "submissions": [{% for entry in site.data %}{{ entry[1] | jsonify | replace: '<', '\u003c' }}{% unless forloop.last %},{% endunless %}{% endfor %}]
+}

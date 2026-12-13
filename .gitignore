@@ -1,2 +1,6 @@
 .DS_store
 .idea
+dist/
+_site/
+.jekyll-cache/
+__pycache__/
